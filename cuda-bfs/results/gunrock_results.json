@@ -1,0 +1,61 @@
+{
+    "avg_process_time": 1.0514559745788574,
+    "command_line": "./build/bin/bfs -m /content/cuda-bfs/datasets/soc-Epinions1.mtx -s 0 -n 10 --validate --export_metrics -d /content/cuda-bfs/results -f gunrock_results.json",
+    "compiler": "Gnu GCC C/C++",
+    "compiler_version": "130300000",
+    "engine": "Essentials",
+    "git_commit_sha": "845c062d40afabc72d129634c556d7d72bb7c68c",
+    "gpuinfo": {
+        "clock_rate": "1590000",
+        "compute_version": "75",
+        "driver_version": "13000",
+        "major": "7",
+        "minor": "5",
+        "multi_processor_count": "40",
+        "name": "Tesla T4",
+        "runtime_version": "13000",
+        "total_global_mem": "2752184320"
+    },
+    "graph_file": "/content/cuda-bfs/datasets/soc-Epinions1.mtx",
+    "graph_type": "market",
+    "max_process_time": 1.385472059249878,
+    "min_process_time": 0.950111985206604,
+    "num_edges": 508837,
+    "num_vertices": 75879,
+    "primitive": "bfs",
+    "process_times": [
+        1.385472059249878,
+        1.234015941619873,
+        1.1284159421920776,
+        0.950111985206604,
+        0.95551997423172,
+        0.9534080028533936,
+        0.9764159917831421,
+        0.9905920028686523,
+        0.9775360226631165,
+        0.9630720019340515
+    ],
+    "schema": "2022-10-28",
+    "srcs": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+    ],
+    "stddev_process_time": 0.14230838418006897,
+    "sysinfo": {
+        "machine": "x86_64",
+        "nodename": "9fb2f80c8432",
+        "release": "6.6.159+",
+        "sysname": "Linux",
+        "version": "#1 SMP Thu Oct 22 03:07:54 UTC 2026"
+    },
+    "tags": [],
+    "time": "Wed Dec 02 03:59:39 2026"
+}
